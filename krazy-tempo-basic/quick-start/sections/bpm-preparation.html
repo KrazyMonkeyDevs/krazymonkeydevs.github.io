@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Checking and preparing BPM information for Krazy Tempo Basic.">
+<meta name="color-scheme" content="dark">
+<title>Preparing BPM information — Krazy Tempo Basic Quick Start Guide</title>
+<link rel="stylesheet" href="../assets/style.css">
+    <meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <a class="brand" href="../index.html">KRAZY <b>MONKEY</b> DEVS</a>
+        <a class="front-button" href="../index.html">RETURN TO FRONT</a>
+    </div>
+</header>
+
+<main class="manual-page">
+
+    <div class="breadcrumb">
+        <a href="../index.html">Quick Start Guide</a> / Preparing BPM information
+    </div>
+
+    <h1>Preparing BPM information</h1>
+
+    <section>
+        <h2>Checking your BPM information</h2>
+
+        <p>Music tag editors allow you to view and edit your music file metadata. Search for <a href="https://www.google.com/search?q=music+tag+editor"
+            data-search="music tag editor"
+            target="_blank"
+            rel="noopener noreferrer">music tag editor</a> in the Google Play Store or Apple App Store. Make sure the one you choose supports your music file formats and allows editing of BPM metadata.</p>
+
+        <p>Look for a field named BPM. Tag editors that display information for multiple files make it easier to identify missing BPM information.</p>
+
+        <p>If you already have a music player app, try tapping and holding a track or opening its context menu (often shown as three dots). Look for <strong>Tag</strong>, <strong>Track Information</strong> or <strong>Details</strong>.</p>
+
+        <p>Not all music players display BPM information or allow editing of music file metadata.</p>
+    </section>
+
+    <section>
+        <h2>Adding BPM information</h2>
+
+        <p>If your music files are missing BPM information, you will need a <a href="https://www.google.com/search?q=BPM+analyzer"
+            data-search="BPM analyzer"
+            target="_blank"
+            rel="noopener noreferrer">BPM analyzer</a> that works with your device and music file formats. Some BPM analyzers calculate BPM automatically, while others allow you to tap along to the beat of your music.</p>
+
+        <p>When choosing a BPM analyzer, check for the following:</p>
+
+        <ul>
+            <li>Music file format compatibility.</li>
+            <li>BPM results in whole numbers (less critical if you have a music tag editor).</li>
+            <li>Saving BPM information directly into music files (less critical if you have a music tag editor).</li>
+            <li>Batch analysis of music files rather than individual file analysis (for efficiency).</li>
+        </ul>
+
+        <p>Automated BPM analysis results may vary between analyzers, even for the same music file. Tapping along to the beat of your music is more involved and less convenient, but gives you a BPM that reflects how you listen to your music.</p>
+    </section>
+
+    <div class="callout">
+        Exercise caution when using online BPM analysis or metadata editing services. Modified music files downloaded from untrusted sources may compromise the security of your device.
+    </div>
+
+    <nav class="section-nav" aria-label="Section navigation">
+        <a href="music-preparation.html">&larr; Preparing your music</a>
+        <a href="first-session.html">Your first session &rarr;</a>
+    </nav>
+
+</main>
+
+<footer>
+    <p>Krazy Monkey Devs</p>
+    <p>A little different. On purpose.</p>
+</footer>
+
+<script>
+    const ua = navigator.userAgent;
+
+    const isAndroid = /Android/i.test(ua);
+
+    const isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+        (navigator.platform === "MacIntel" &&
+         navigator.maxTouchPoints > 1);
+
+    document.querySelectorAll("a[data-search]").forEach(link => {
+        let query = link.dataset.search;
+
+        if (isAndroid) {
+            query += " site:play.google.com/store/apps";
+        } else if (isIOS) {
+            query += " site:apps.apple.com";
+        }
+
+        link.href = "https://www.google.com/search?q=" +
+            encodeURIComponent(query);
+    });
+</script>
+
+</body>
+</html>
